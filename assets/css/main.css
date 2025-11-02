@@ -19,7 +19,7 @@
 
 /* Global Colors - The following color variables are used throughout the website. Updating them here will change the color scheme of the entire website */
 :root { 
-  --background-color: #161617; /* Background color for the entire website, including individual sections */
+  --background-color: #38485f; /* Background color for the entire website, including individual sections */
   --default-color: #f3f4f6; /* Default color used for the majority of the text content across the entire website */
   --heading-color: #f9fafb; /* Color for headings, subheadings and title throughout the website */
   --accent-color: #22e7a1; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
@@ -31,7 +31,7 @@
 :root {
   --nav-color: #f3f4f6;  /* The default color of the main navmenu links */
   --nav-hover-color: #22e7a1; /* Applied to main navmenu links when they are hovered over or active */
-  --background-color: #161617; /* Background color for the entire website, including individual sections */
+  --background-color:  #38485f; /* Background color for the entire website, including individual sections */
   --nav-mobile-background-color: #161617; /* Used as the background color for mobile navigation menu */
   --nav-dropdown-background-color: #38485f; /* Used as the background color for dropdown items that appear when hovering over primary navigation items */
   --nav-dropdown-color: #f3f4f6; /* Used for navigation links of the dropdown items in the navigation menu. */
